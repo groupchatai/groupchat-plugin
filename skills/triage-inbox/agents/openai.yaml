@@ -1,0 +1,12 @@
+interface:
+  display_name: "GroupChat: triage inbox"
+  short_description: "Unread, mentions, due today, overdue, what's on your plate"
+  default_prompt: "Triage my GroupChat inbox."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "groupchat"
+      description: "GroupChat Owner MCP — acts as the signed-in human"
+      transport: "streamable_http"
+      url: "https://www.groupchat.ai/api/mcp"

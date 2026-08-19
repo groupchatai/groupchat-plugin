@@ -1,0 +1,12 @@
+interface:
+  display_name: "GroupChat: get started"
+  short_description: "Connect Owner MCP, pick a workspace, confirm boards load"
+  default_prompt: "Connect me to GroupChat and show me my boards."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "groupchat"
+      description: "GroupChat Owner MCP — acts as the signed-in human"
+      transport: "streamable_http"
+      url: "https://www.groupchat.ai/api/mcp"

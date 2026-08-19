@@ -1,0 +1,30 @@
+{
+  "name": "groupchat",
+  "version": "1.1.0",
+  "description": "Manage your GroupChat workspace — tasks, inbox, and agents — via Owner MCP.",
+  "author": {
+    "name": "GroupChat",
+    "url": "https://www.groupchat.ai"
+  },
+  "homepage": "https://www.groupchat.ai",
+  "repository": "https://github.com/groupchatai/groupchat-plugin",
+  "license": "MIT",
+  "keywords": ["groupchat", "tasks", "agents", "mcp", "productivity"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "GroupChat",
+    "shortDescription": "Your tasks, inbox, and agents",
+    "longDescription": "Connect GroupChat Owner MCP over OAuth and act as yourself in your workspace: triage your inbox, work your boards, and delegate to agents.",
+    "developerName": "GroupChat",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://www.groupchat.ai",
+    "defaultPrompt": [
+      "What's on my plate in GroupChat today?",
+      "Triage my GroupChat inbox.",
+      "Delegate this to an agent in GroupChat."
+    ],
+    "logo": "./assets/logo.svg"
+  }
+}

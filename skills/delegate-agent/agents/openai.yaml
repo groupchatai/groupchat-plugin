@@ -1,0 +1,12 @@
+interface:
+  display_name: "GroupChat: delegate an agent"
+  short_description: "Human owner vs launch now vs launch at due time vs when-X-then-Y"
+  default_prompt: "Delegate this GroupChat task to an agent."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "groupchat"
+      description: "GroupChat Owner MCP — acts as the signed-in human"
+      transport: "streamable_http"
+      url: "https://www.groupchat.ai/api/mcp"

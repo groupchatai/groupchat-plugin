@@ -1,0 +1,13 @@
+{
+  "name": "groupchat",
+  "version": "1.1.0",
+  "description": "Manage your GroupChat workspace — tasks, inbox, and agents — via Owner MCP.",
+  "author": {
+    "name": "GroupChat",
+    "url": "https://www.groupchat.ai"
+  },
+  "homepage": "https://www.groupchat.ai",
+  "repository": "https://github.com/groupchatai/groupchat-plugin",
+  "license": "MIT",
+  "keywords": ["groupchat", "tasks", "agents", "mcp", "productivity"]
+}
