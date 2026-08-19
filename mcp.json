@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "groupchat": {
+      "type": "http",
+      "url": "https://www.groupchat.ai/api/mcp"
+    }
+  }
+}
