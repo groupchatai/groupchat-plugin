@@ -1,5 +1,6 @@
 {
   "name": "groupchat",
+  "displayName": "GroupChat",
   "description": "Manage your GroupChat workspace — tasks, inbox, and agents — via Owner MCP.",
   "version": "1.1.0",
   "author": {

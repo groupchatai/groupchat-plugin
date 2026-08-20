@@ -19,7 +19,7 @@ mkdir -p ~/.cursor/plugins/local
 ln -s /absolute/path/to/groupchat-plugin ~/.cursor/plugins/local/groupchat
 ```
 
-Reload Cursor. Under **Customize → Plugins** you should see **one** connector (`groupchat` → `https://www.groupchat.ai/api/mcp`) and **three** skills.
+Reload Cursor. Under **Customize → Plugins** you should see **GroupChat**, **one** connector (`groupchat` → `https://www.groupchat.ai/api/mcp`) and **three** skills.
 
 ### Claude Code
 

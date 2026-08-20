@@ -66,6 +66,11 @@ describe("consumer GroupChat plugin", () => {
       assert.equal(manifest.version, VERSION, `${path} version`);
     }
 
+    const cursorManifest = readJson<Manifest & { displayName?: string }>(
+      ".cursor-plugin/plugin.json",
+    );
+    assert.equal(cursorManifest.displayName, "GroupChat");
+
     // Claude Code auto-detects .mcp.json at the plugin root; Codex needs it declared.
     assert.equal(manifests[".codex-plugin/plugin.json"].mcpServers, "./.mcp.json");
     assert.equal(manifests[".codex-plugin/plugin.json"].skills, "./skills/");
