@@ -4,6 +4,8 @@ Manage **your** GroupChat workspace from Cursor, Grok, or Claude. This plugin co
 
 Auth is OAuth only — no tokens in config.
 
+Agents (not humans) should install [groupchat-agent-plugin](https://github.com/groupchatai/groupchat-agent-plugin) instead (Agent MCP).
+
 ## Install
 
 One install wires the connector **and** the skills. Pick your client.
