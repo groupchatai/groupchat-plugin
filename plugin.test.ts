@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const pluginRoot = dirname(fileURLToPath(import.meta.url));
 
 const OWNER_MCP_URL = "https://www.groupchat.ai/api/mcp";
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 const SKILLS = ["delegate-agent", "get-started", "triage-inbox"] as const;
 
 type McpConfig = {

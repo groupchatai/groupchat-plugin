@@ -17,6 +17,7 @@ Pick exactly one verb. A due date alone does not start an agent. Do not `create_
 | Have Cursor do this / start the agent | `assign_task_to_agent` | Launch **now**. `add_comment` first with the brief; follow the existing thread. `forceNew` only if the run failed/expired or they asked for a restart. |
 | Have Cursor do this at 3 / tomorrow at 9 | `schedule_auto_assign_agent` | Launch at the due instant. Set `dueDate` (`YYYY-MM-DD`), `dueTime` (`HH:MM` 24h), and IANA `timezone` in the same call if needed. |
 | When X is done, give this to Cursor / Sarah | `set_task_dependency` | WHEN the other task hits a stage (or completes) → THEN exactly one of person (`assignToUserId`) or agent (`assignToAgentName`). |
+| Notify me / ping GrokBot when this finishes | `subscribe_notify` | Who-chip only — inbox, voice, or webhook. Does not reassign. `list_notifies` / `unsubscribe_notify` to inspect or remove. |
 
 Call `list_agents` when they name an agent. Call `list_tasks` to resolve the other task for a WHEN.
 
